@@ -90,17 +90,6 @@ Completed four Cisco Networking Academy courses as part of the **CCNAv7** curric
   </tr>
 </table>
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=marouanelh1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marouanelh1&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=marouanelh1&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" alt="" width="100%">
 </p>
