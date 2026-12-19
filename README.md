@@ -1,22 +1,53 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=marouanelh1&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=Vanilla%20web%20apps%2C%20built%20from%20scratch&descAlignY=72&descSize=18" alt="marouanelh1" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Merouane%20Lahmar&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20%7C%20Networks%20%7C%20Software&descAlignY=72&descSize=17" alt="Merouane Lahmar" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+web+apps+with+HTML%2C+CSS+%26+JavaScript;Prayer+times+%C2%B7+Weather+%C2%B7+Calculator+%C2%B7+Calories;No+frameworks.+No+build+step.+Just+open+and+use." alt="Building web apps with HTML, CSS and JavaScript">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Computer+Network+Engineering+%26+Security;Programming+%7C+Web+Development+%7C+Databases;Learning%2C+building%2C+and+improving+every+day" alt="Computer Science, networking and software development">
 </p>
 
 ## About me
 
-- I build small, practical web apps with plain HTML, CSS and JavaScript.
-- Every app runs straight in the browser: no frameworks, no build step, nothing to install.
-- I like working with free public APIs, like Aladhan for prayer times and Open-Meteo for weather.
+Hi, I'm **Merouane**, a computer network engineering and security graduate with a broad academic background in computer science and information technology.
 
-## Tech stack
+My studies have covered programming, web development, computer networks, databases, operating systems, and computer architecture. I enjoy understanding how technology works, solving problems, and building practical projects while continuing to develop my skills.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML, CSS, JavaScript, Git, GitHub">
+- 🎓 Licence in Computer Network Engineering and Security
+- 💻 Interested in software development, web technologies, and IT infrastructure
+- 🌐 Academic background in network configuration, protocols, and network security
+- 🚀 Always learning and working on practical projects
+
+## Technical background
+
+### Programming & web development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,c,cpp,java,python" alt="HTML, CSS, JavaScript, C, C++, Java and Python">
 </p>
+
+Programming fundamentals, algorithms, and web development with HTML, CSS, and JavaScript. Academic exposure to C, C++, Java, and Python.
+
+### Networking & infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows">
+</p>
+
+- Cisco Packet Tracer
+- Router and switch configuration
+- Network protocols and services: HTTP, FTP, DNS, DHCP, and SNMP
+- Network concepts: ACLs, STP, WLAN, and VPN
+- Networking fundamentals and security
+
+### Databases, systems & technical tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,matlab" alt="MySQL and MATLAB">
+</p>
+
+- Database fundamentals and MySQL
+- Computer systems and computer architecture
+- MATLAB for mathematical and technical work
 
 ## Featured projects
 
