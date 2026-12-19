@@ -31,7 +31,6 @@ Programming fundamentals, algorithms, and web development with HTML, CSS, and Ja
 ### Networking & infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows">
   <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Icons8-cisco-packet-tracer.svg" alt="Cisco Packet Tracer" height="48" width="48">
 </p>
 
@@ -51,6 +50,10 @@ Completed four Cisco Networking Academy courses as part of the **CCNAv7** curric
 - **Network Security**
 
 ### Operating systems & Linux
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows">
+</p>
 
 - Linux fundamentals and command-line environment
 - Academic experience with Ubuntu, Fedora, and Kali Linux
