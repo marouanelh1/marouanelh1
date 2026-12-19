@@ -32,6 +32,7 @@ Programming fundamentals, algorithms, and web development with HTML, CSS, and Ja
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows">
+  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Icons8-cisco-packet-tracer.svg" alt="Cisco Packet Tracer" height="48" width="48">
 </p>
 
 - Cisco Packet Tracer
