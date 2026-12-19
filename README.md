@@ -60,6 +60,7 @@ Completed four Cisco Networking Academy courses as part of the **CCNAv7** curric
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,matlab" alt="MySQL and MATLAB">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ganttprojectlogo.png" alt="GanttProject" height="48">
 </p>
 
 - Database fundamentals and MySQL
