@@ -40,6 +40,15 @@ Programming fundamentals, algorithms, and web development with HTML, CSS, and Ja
 - Network concepts: ACLs, STP, WLAN, and VPN
 - Networking fundamentals and security
 
+## Cisco Networking Academy certificates
+
+Completed four Cisco Networking Academy courses as part of the **CCNAv7** curriculum:
+
+- **Introduction to Networks**
+- **Switching, Routing, and Wireless Essentials**
+- **Enterprise Networking, Security, and Automation**
+- **Network Security**
+
 ### Operating systems & Linux
 
 - Linux fundamentals and command-line environment
