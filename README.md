@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Merouane%20Lahmar&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20%7C%20Networks%20%7C%20Software&descAlignY=72&descSize=17" alt="Merouane Lahmar" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Merouane%20Lahm&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20%7C%20Networks%20%7C%20Software&descAlignY=72&descSize=17" alt="Merouane Lahm" width="100%">
 </p>
 
 <p align="center">
@@ -8,13 +8,14 @@
 
 ## About me
 
-Hi, I'm **Merouane**, a computer network engineering and security graduate with a broad academic background in computer science and information technology.
+Hi, I'm **Merouane Lahm**, a computer network engineering and security graduate with a broad academic background in computer science and information technology.
 
-My studies have covered programming, web development, computer networks, databases, operating systems, and computer architecture. I enjoy understanding how technology works, solving problems, and building practical projects while continuing to develop my skills.
+My studies have covered programming, web development, computer networks, databases, operating systems, Linux, and computer architecture. I enjoy understanding how technology works, solving problems, and building practical projects while continuing to develop my skills.
 
 - 🎓 Licence in Computer Network Engineering and Security
 - 💻 Interested in software development, web technologies, and IT infrastructure
 - 🌐 Academic background in network configuration, protocols, and network security
+- 🐧 Studied Linux environments and distributions, including Ubuntu, Fedora, and Kali Linux
 - 🚀 Always learning and working on practical projects
 
 ## Technical background
@@ -38,6 +39,12 @@ Programming fundamentals, algorithms, and web development with HTML, CSS, and Ja
 - Network protocols and services: HTTP, FTP, DNS, DHCP, and SNMP
 - Network concepts: ACLs, STP, WLAN, and VPN
 - Networking fundamentals and security
+
+### Operating systems & Linux
+
+- Linux fundamentals and command-line environment
+- Academic experience with Ubuntu, Fedora, and Kali Linux
+- Windows operating system fundamentals
 
 ### Databases, systems & technical tools
 
