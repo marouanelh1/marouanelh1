@@ -59,30 +59,23 @@ Completed four Cisco Networking Academy courses as part of the **CCNAv7** curric
 - Academic experience with Ubuntu, Fedora, and Kali Linux
 - Windows operating system fundamentals
 
-## Featured projects
+## Selected projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/marouanelh1/athan-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marouanelh1&repo=athan-app&theme=tokyonight&hide_border=true" alt="AL ATHAN"></a>
-      <br><b>AL ATHAN</b>: prayer times, Hijri dates, a monthly timetable and a Qibla compass for any city.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/marouanelh1/weather-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marouanelh1&repo=weather-app&theme=tokyonight&hide_border=true" alt="METEO"></a>
-      <br><b>METEO</b>: weather dashboard with current conditions, a 24-hour strip and a 7-day outlook.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/marouanelh1/calculator-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marouanelh1&repo=calculator-app&theme=tokyonight&hide_border=true" alt="CALCULATRICE"></a>
-      <br><b>CALCULATRICE</b>: calculator with history, keyboard shortcuts and a light/dark theme.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/marouanelh1/calories-counter-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marouanelh1&repo=calories-counter-app&theme=tokyonight&hide_border=true" alt="CALORY"></a>
-      <br><b>CALORY</b>: daily meal and calorie tracker with a goal, categories and saved data.
-    </td>
-  </tr>
-</table>
+A few practical projects built with HTML, CSS, and JavaScript:
+
+| Project | Overview | Main features |
+|---|---|---|
+| [**AL ATHAN**](https://github.com/marouanelh1/athan-app) | Prayer times dashboard | Prayer schedules, Qibla compass, Hijri calendar, monthly timetable |
+| [**METEO**](https://github.com/marouanelh1/weather-app) | Weather dashboard | Current conditions, 24-hour forecast, 7-day outlook, city search |
+| [**CALCULATRICE**](https://github.com/marouanelh1/calculator-app) | Responsive calculator | Arithmetic, calculation history, keyboard shortcuts, themes |
+| [**CALORY**](https://github.com/marouanelh1/calories-counter-app) | Daily meal and calorie tracker | Meal management, calorie goals, categories, saved data |
+
+## Areas of interest
+
+- Software development and practical web applications
+- Computer networks, infrastructure, and network security
+- Linux environments and operating systems
+- Learning new tools and improving existing projects
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" alt="" width="100%">
