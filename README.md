@@ -59,17 +59,6 @@ Completed four Cisco Networking Academy courses as part of the **CCNAv7** curric
 - Academic experience with Ubuntu, Fedora, and Kali Linux
 - Windows operating system fundamentals
 
-### Databases, systems & technical tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,matlab" alt="MySQL and MATLAB">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ganttprojectlogo.png" alt="GanttProject" height="48">
-</p>
-
-- Database fundamentals and MySQL
-- Computer systems and computer architecture
-- MATLAB for mathematical and technical work
-
 ## Featured projects
 
 <table>
