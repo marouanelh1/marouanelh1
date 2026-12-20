@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/same_composition_ascii_portrait_as_previous_but_n.png" width="600" alt="ASCII portrait based on my original photograph">
+  <img src="./assets/ascii-portrait-transparent.png" width="600" alt="ASCII portrait based on my original photograph">
 </p>
 
 ## About me
