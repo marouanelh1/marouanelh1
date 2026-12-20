@@ -6,35 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Computer+Network+Engineering+%26+Security;Programming+%7C+Web+Development+%7C+Databases;Learning%2C+building%2C+and+improving+every+day" alt="Computer Science, networking and software development">
 </p>
 
-## ASCII portrait
-
-<pre>
-                 .-#%@@@%#-.
-             .#@@@@@@@@@@@@@@#.
-           .%@@@@@@@@@@@@@@@@@@%.
-          #@@@@@@@@@@@@@@@@@@@@@@#
-         #@@@@@@@@@@@@@@@@@@@@@@@@#
-         @@@@@@@@@@@@@@%#*%@@@@@@@@
-         @@@@@@@@@@@%*+====+%@@@@@@
-         %@@@@@@%*+==========#@@@@%
-          @@@@%*===++===++====#@@#
-           @@#==#%%%*==*%%%#===%#
-           %#===+**+====**+====+
-           +=======+===========+
-           ++======++=++======*+
-            *+=====+****+====*#
-             #*===**++++**==*#
-              %#*==+++++===#%
-               %@%#*****#%@@
-                %@@@@@@@@@%
-                 *%@@@@@%*
-                  +*****+
-               .-+=======+-.
-           .-##*+=========+*##-.
-       .-#@@@@@@#+=======+#@@@@@@#-.
-      #@@@@@@@@@@#++===++#@@@@@@@@@@#
-     #@@@@@@@@@@@@#++=++#@@@@@@@@@@@@#
-</pre>
+<p align="center">
+  <img src="./assets/ascii-portrait.svg" width="780" alt="ASCII portrait based on my original photograph">
+</p>
 
 ## About me
 
