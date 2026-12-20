@@ -84,6 +84,12 @@ A few practical projects built with HTML, CSS, and JavaScript:
 - Linux environments and operating systems
 - Learning new tools and improving existing projects
 
+## GitHub contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marouanelh1/marouanelh1/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%">
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" alt="" width="100%">
 </p>
