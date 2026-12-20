@@ -30,15 +30,22 @@ Programming fundamentals, algorithms, and web development with HTML, CSS, and Ja
 
 ### Networking & infrastructure
 
-<p>
-  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Icons8-cisco-packet-tracer.svg" alt="Cisco Packet Tracer" height="48" width="48">
+<p align="left">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Icons8-cisco-packet-tracer.svg" alt="Cisco Packet Tracer" height="58" width="58">
+  &nbsp;&nbsp;
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_nmap.png" alt="Nmap" height="58">
+  &nbsp;&nbsp;
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/PuTTY_Icon_upstream.svg" alt="PuTTY" height="58" width="58">
+  &nbsp;&nbsp;
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Wireshark_icon.svg" alt="Wireshark" height="58" width="58">
 </p>
 
-- Cisco Packet Tracer
-- Router and switch configuration
+- **Cisco Packet Tracer** — network topology design, simulation, and router/switch configuration
+- **Nmap** — network discovery and port-scanning fundamentals
+- **PuTTY** — remote terminal access using SSH and serial connections
+- **Wireshark** — packet capture and protocol analysis
 - Network protocols and services: HTTP, FTP, DNS, DHCP, and SNMP
 - Network concepts: ACLs, STP, WLAN, and VPN
-- Networking fundamentals and security
 
 ## Cisco Networking Academy certificates
 
