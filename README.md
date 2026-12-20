@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Merouane%20Lahm&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20%7C%20Networks%20%7C%20Software&descAlignY=72&descSize=17" alt="Merouane Lahm" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Merouane&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20%7C%20Networks%20%7C%20Software&descAlignY=72&descSize=17" alt="Merouane" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ## About me
 
-Hi, I'm **Merouane Lahm**, a computer network engineering and security graduate with a broad academic background in computer science and information technology.
+Hi, I'm **Merouane**, a computer network engineering and security graduate with a broad academic background in computer science and information technology.
 
 My studies have covered programming, web development, computer networks, databases, operating systems, Linux, and computer architecture. I enjoy understanding how technology works, solving problems, and building practical projects while continuing to develop my skills.
 
